@@ -1,0 +1,8 @@
+{
+  "/[locale]/manage/orders/page": "app/[locale]/manage/orders/page.js",
+  "/[locale]/manage/tables/page": "app/[locale]/manage/tables/page.js",
+  "/[locale]/guest/orders/page": "app/[locale]/guest/orders/page.js",
+  "/[locale]/manage/dashboard/page": "app/[locale]/manage/dashboard/page.js",
+  "/[locale]/guest/menu/page": "app/[locale]/guest/menu/page.js",
+  "/[locale]/manage/accounts/page": "app/[locale]/manage/accounts/page.js"
+}
